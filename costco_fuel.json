@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-27T18:30:32.286Z",
+  "updatedAt": "2026-11-28T17:14:17.845Z",
   "items": [
     {
       "retailer": "Costco",
@@ -18,7 +18,7 @@
       "town": "Bristol",
       "postcode": "BS11 9EZ",
       "prices": {
-        "unleaded": 149.9,
+        "unleaded": 147.9,
         "diesel": 182.9,
         "super": 162.9
       }
@@ -41,8 +41,8 @@
       "postcode": "CV4 9AQ",
       "prices": {
         "unleaded": 149.9,
-        "diesel": 186.9,
-        "super": 158.9
+        "diesel": 185.9,
+        "super": 157.9
       }
     },
     {
@@ -51,8 +51,8 @@
       "town": "Derby",
       "postcode": "DE21 6RS",
       "prices": {
-        "unleaded": 150.9,
-        "diesel": 184.9,
+        "unleaded": 149.9,
+        "diesel": 183.9,
         "super": 161.9
       }
     },
@@ -62,7 +62,7 @@
       "town": "Edinburgh",
       "postcode": "EH20 9BY",
       "prices": {
-        "unleaded": 151.9,
+        "unleaded": 150.9,
         "diesel": 182.9,
         "super": 160.9
       }
@@ -73,8 +73,8 @@
       "town": "Gateshead",
       "postcode": "NE11 9DH",
       "prices": {
-        "unleaded": 147.9,
-        "diesel": 184.9,
+        "unleaded": 145.9,
+        "diesel": 183.9,
         "super": 156.9
       }
     },
@@ -84,7 +84,7 @@
       "town": "Glasgow",
       "postcode": "G21 1YX",
       "prices": {
-        "unleaded": 149.9,
+        "unleaded": 147.9,
         "diesel": 184.9,
         "super": 158.9
       }
@@ -97,7 +97,7 @@
       "prices": {
         "unleaded": 142.9,
         "diesel": 183.9,
-        "super": 153.9
+        "super": 152.9
       }
     },
     {
@@ -106,7 +106,7 @@
       "town": "Leeds",
       "postcode": "LS10 1BG",
       "prices": {
-        "unleaded": 147.9,
+        "unleaded": 146.9,
         "diesel": 180.9,
         "super": 154.9
       }
@@ -119,7 +119,7 @@
       "prices": {
         "unleaded": 149.9,
         "diesel": 182.9,
-        "super": 158.9
+        "super": 157.9
       }
     },
     {
@@ -128,8 +128,8 @@
       "town": "Liverpool",
       "postcode": "L3 7HY",
       "prices": {
-        "unleaded": 149.9,
-        "diesel": 180.9,
+        "unleaded": 148.9,
+        "diesel": 179.9,
         "super": 156.9
       }
     },
@@ -150,7 +150,7 @@
       "town": "Oldham",
       "postcode": "OL9 8AU",
       "prices": {
-        "unleaded": 149.9,
+        "unleaded": 147.9,
         "diesel": 183.9,
         "super": 157.9
       }
@@ -163,7 +163,7 @@
       "prices": {
         "unleaded": 147.9,
         "diesel": 185.9,
-        "super": 157.9
+        "super": 155.9
       }
     },
     {
@@ -172,7 +172,7 @@
       "town": "Sheffield",
       "postcode": "S9 4WU",
       "prices": {
-        "unleaded": 149.9,
+        "unleaded": 148.9,
         "diesel": 182.9,
         "super": 158.9
       }
@@ -195,8 +195,8 @@
       "postcode": "SG1 2EH",
       "prices": {
         "unleaded": 151.9,
-        "diesel": 187.9,
-        "super": 160.9
+        "diesel": 186.9,
+        "super": 159.9
       }
     },
     {
@@ -205,9 +205,9 @@
       "town": "Thurrock",
       "postcode": "RM20 3WY",
       "prices": {
-        "unleaded": 150.9,
-        "diesel": 185.9,
-        "super": 159.9
+        "unleaded": 149.9,
+        "diesel": 184.9,
+        "super": 158.9
       }
     },
     {
@@ -216,7 +216,7 @@
       "town": "Watford",
       "postcode": "WD25 8JS",
       "prices": {
-        "unleaded": 151.9,
+        "unleaded": 149.9,
         "diesel": 180.9,
         "super": 160.9
       }
