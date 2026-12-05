@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T17:29:15.409Z",
+  "updatedAt": "2026-12-05T17:33:09.280Z",
   "items": [
     {
       "retailer": "Costco",
@@ -29,9 +29,9 @@
       "town": "Chester",
       "postcode": "CH1 6LT",
       "prices": {
-        "unleaded": 144.9,
+        "unleaded": 143.9,
         "diesel": 174.9,
-        "super": 156.9
+        "super": 155.9
       }
     },
     {
@@ -51,9 +51,9 @@
       "town": "Derby",
       "postcode": "DE21 6RS",
       "prices": {
-        "unleaded": 147.9,
-        "diesel": 180.9,
-        "super": 156.9
+        "unleaded": 145.9,
+        "diesel": 179.9,
+        "super": 154.9
       }
     },
     {
@@ -73,9 +73,9 @@
       "town": "Gateshead",
       "postcode": "NE11 9DH",
       "prices": {
-        "unleaded": 143.9,
+        "unleaded": 142.9,
         "diesel": 180.9,
-        "super": 152.9
+        "super": 151.9
       }
     },
     {
@@ -84,9 +84,9 @@
       "town": "Glasgow",
       "postcode": "G21 1YX",
       "prices": {
-        "unleaded": 146.9,
+        "unleaded": 144.9,
         "diesel": 181.9,
-        "super": 154.9
+        "super": 153.9
       }
     },
     {
@@ -117,8 +117,8 @@
       "town": "Leicester",
       "postcode": "LE4 8BX",
       "prices": {
-        "unleaded": 147.9,
-        "diesel": 180.9,
+        "unleaded": 145.9,
+        "diesel": 179.9,
         "super": 155.9
       }
     },
@@ -128,9 +128,9 @@
       "town": "Liverpool",
       "postcode": "L3 7HY",
       "prices": {
-        "unleaded": 146.9,
+        "unleaded": 145.9,
         "diesel": 176.9,
-        "super": 153.9
+        "super": 152.9
       }
     },
     {
@@ -141,7 +141,7 @@
       "prices": {
         "unleaded": 140.9,
         "diesel": 175.9,
-        "super": 151.9
+        "super": 150.9
       }
     },
     {
@@ -150,9 +150,9 @@
       "town": "Oldham",
       "postcode": "OL9 8AU",
       "prices": {
-        "unleaded": 143.9,
+        "unleaded": 142.9,
         "diesel": 180.9,
-        "super": 153.9
+        "super": 151.9
       }
     },
     {
@@ -161,9 +161,9 @@
       "town": "Reading",
       "postcode": "RG2 6UE",
       "prices": {
-        "unleaded": 143.9,
+        "unleaded": 142.9,
         "diesel": 181.9,
-        "super": 152.9
+        "super": 151.9
       }
     },
     {
@@ -195,8 +195,8 @@
       "postcode": "SG1 2EH",
       "prices": {
         "unleaded": 147.9,
-        "diesel": 184.9,
-        "super": 157.9
+        "diesel": 182.9,
+        "super": 156.9
       }
     },
     {
@@ -206,8 +206,8 @@
       "postcode": "RM20 3WY",
       "prices": {
         "unleaded": 146.9,
-        "diesel": 183.9,
-        "super": 155.9
+        "diesel": 182.9,
+        "super": 154.9
       }
     },
     {
