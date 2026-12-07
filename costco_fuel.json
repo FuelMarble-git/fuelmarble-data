@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T17:30:19.171Z",
+  "updatedAt": "2026-12-07T22:11:01.778Z",
   "items": [
     {
       "retailer": "Costco",
@@ -7,88 +7,220 @@
       "town": "Birmingham",
       "postcode": "B7 5SA",
       "prices": {
-        "unleaded": 144.9,
-        "diesel": 175.9,
+        "unleaded": 143.9,
+        "diesel": 174.9,
         "super": 154.9
+      }
+    },
+    {
+      "retailer": "Costco",
+      "site": "Costco Bristol",
+      "town": "Bristol",
+      "postcode": "BS11 9EZ",
+      "prices": {
+        "unleaded": 145.9,
+        "diesel": 181.9,
+        "super": 159.9
+      }
+    },
+    {
+      "retailer": "Costco",
+      "site": "Costco Chester",
+      "town": "Chester",
+      "postcode": "CH1 6LT",
+      "prices": {
+        "unleaded": 142.9,
+        "diesel": 174.9,
+        "super": 155.9
+      }
+    },
+    {
+      "retailer": "Costco",
+      "site": "Costco Coventry",
+      "town": "Coventry",
+      "postcode": "CV4 9AQ",
+      "prices": {
+        "unleaded": 143.9,
+        "diesel": 180.9,
+        "super": 153.9
+      }
+    },
+    {
+      "retailer": "Costco",
+      "site": "Costco Derby",
+      "town": "Derby",
+      "postcode": "DE21 6RS",
+      "prices": {
+        "unleaded": 144.9,
+        "diesel": 178.9,
+        "super": 154.9
+      }
+    },
+    {
+      "retailer": "Costco",
+      "site": "Costco Edinburgh",
+      "town": "Edinburgh",
+      "postcode": "EH20 9BY",
+      "prices": {
+        "unleaded": 147.9,
+        "diesel": 180.9,
+        "super": 156.9
+      }
+    },
+    {
+      "retailer": "Costco",
+      "site": "Costco Gateshead",
+      "town": "Gateshead",
+      "postcode": "NE11 9DH",
+      "prices": {
+        "unleaded": 142.9,
+        "diesel": 179.9,
+        "super": 151.9
+      }
+    },
+    {
+      "retailer": "Costco",
+      "site": "Costco Glasgow",
+      "town": "Glasgow",
+      "postcode": "G21 1YX",
+      "prices": {
+        "unleaded": 141.9,
+        "diesel": 180.9,
+        "super": 150.9
+      }
+    },
+    {
+      "retailer": "Costco",
+      "site": "Costco Haydock",
+      "town": "Haydock",
+      "postcode": "WA11 9FA",
+      "prices": {
+        "unleaded": 138.9,
+        "diesel": 176.9,
+        "super": 149.9
+      }
+    },
+    {
+      "retailer": "Costco",
+      "site": "Costco Leeds",
+      "town": "Leeds",
+      "postcode": "LS10 1BG",
+      "prices": {
+        "unleaded": 144.9,
+        "diesel": 179.9,
+        "super": 152.9
+      }
+    },
+    {
+      "retailer": "Costco",
+      "site": "Costco Leicester",
+      "town": "Leicester",
+      "postcode": "LE4 8BX",
+      "prices": {
+        "unleaded": 145.9,
+        "diesel": 179.9,
+        "super": 154.9
+      }
+    },
+    {
+      "retailer": "Costco",
+      "site": "Costco Liverpool",
+      "town": "Liverpool",
+      "postcode": "L3 7HY",
+      "prices": {
+        "unleaded": 145.9,
+        "diesel": 176.9,
+        "super": 152.9
+      }
+    },
+    {
+      "retailer": "Costco",
+      "site": "Costco Manchester",
+      "town": "Manchester",
+      "postcode": "M41 7PP",
+      "prices": {
+        "unleaded": 140.9,
+        "diesel": 175.9,
+        "super": 150.9
+      }
+    },
+    {
+      "retailer": "Costco",
+      "site": "Costco Oldham",
+      "town": "Oldham",
+      "postcode": "OL9 8AU",
+      "prices": {
+        "unleaded": 142.9,
+        "diesel": 179.9,
+        "super": 151.9
+      }
+    },
+    {
+      "retailer": "Costco",
+      "site": "Costco Reading",
+      "town": "Reading",
+      "postcode": "RG2 6UE",
+      "prices": {
+        "unleaded": 142.9,
+        "diesel": 181.9,
+        "super": 151.9
+      }
+    },
+    {
+      "retailer": "Costco",
+      "site": "Costco Sheffield",
+      "town": "Sheffield",
+      "postcode": "S9 4WU",
+      "prices": {
+        "unleaded": 144.9,
+        "diesel": 180.9,
+        "super": 153.9
+      }
+    },
+    {
+      "retailer": "Costco",
+      "site": "Costco Southampton",
+      "town": "Southampton",
+      "postcode": "SO15 8TA",
+      "prices": {
+        "unleaded": 147.9,
+        "diesel": 177.9,
+        "super": 160.9
+      }
+    },
+    {
+      "retailer": "Costco",
+      "site": "Costco Stevenage",
+      "town": "Stevenage",
+      "postcode": "SG1 2EH",
+      "prices": {
+        "unleaded": 147.9,
+        "diesel": 182.9,
+        "super": 156.9
+      }
+    },
+    {
+      "retailer": "Costco",
+      "site": "Costco Thurrock",
+      "town": "Thurrock",
+      "postcode": "RM20 3WY",
+      "prices": {
+        "unleaded": 145.9,
+        "diesel": 181.9,
+        "super": 154.9
+      }
+    },
+    {
+      "retailer": "Costco",
+      "site": "Costco Watford",
+      "town": "Watford",
+      "postcode": "WD25 8JS",
+      "prices": {
+        "unleaded": 147.9,
+        "diesel": 177.9,
+        "super": 158.9
       }
     }
   ],
-  "errors": [
-    {
-      "store": "Bristol",
-      "error": "No prices found in rendered text"
-    },
-    {
-      "store": "Chester",
-      "error": "No prices found in rendered text"
-    },
-    {
-      "store": "Coventry",
-      "error": "No prices found in rendered text"
-    },
-    {
-      "store": "Derby",
-      "error": "No prices found in rendered text"
-    },
-    {
-      "store": "Edinburgh",
-      "error": "No prices found in rendered text"
-    },
-    {
-      "store": "Gateshead",
-      "error": "No prices found in rendered text"
-    },
-    {
-      "store": "Glasgow",
-      "error": "No prices found in rendered text"
-    },
-    {
-      "store": "Haydock",
-      "error": "No prices found in rendered text"
-    },
-    {
-      "store": "Leeds",
-      "error": "No prices found in rendered text"
-    },
-    {
-      "store": "Leicester",
-      "error": "No prices found in rendered text"
-    },
-    {
-      "store": "Liverpool",
-      "error": "No prices found in rendered text"
-    },
-    {
-      "store": "Manchester",
-      "error": "No prices found in rendered text"
-    },
-    {
-      "store": "Oldham",
-      "error": "No prices found in rendered text"
-    },
-    {
-      "store": "Reading",
-      "error": "No prices found in rendered text"
-    },
-    {
-      "store": "Sheffield",
-      "error": "No prices found in rendered text"
-    },
-    {
-      "store": "Southampton",
-      "error": "No prices found in rendered text"
-    },
-    {
-      "store": "Stevenage",
-      "error": "No prices found in rendered text"
-    },
-    {
-      "store": "Thurrock",
-      "error": "No prices found in rendered text"
-    },
-    {
-      "store": "Watford",
-      "error": "No prices found in rendered text"
-    }
-  ]
+  "errors": []
 }
