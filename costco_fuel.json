@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T23:44:44.350Z",
+  "updatedAt": "2026-12-11T02:04:17.203Z",
   "items": [
     {
       "retailer": "Costco",
@@ -7,8 +7,8 @@
       "town": "Birmingham",
       "postcode": "B7 5SA",
       "prices": {
-        "unleaded": 141.9,
-        "diesel": 174.9,
+        "unleaded": 139.9,
+        "diesel": 173.9,
         "super": 149.9
       }
     },
@@ -19,7 +19,7 @@
       "postcode": "BS11 9EZ",
       "prices": {
         "unleaded": 144.9,
-        "diesel": 180.9,
+        "diesel": 179.9,
         "super": 158.9
       }
     },
@@ -41,7 +41,7 @@
       "postcode": "CV4 9AQ",
       "prices": {
         "unleaded": 143.9,
-        "diesel": 177.9,
+        "diesel": 176.9,
         "super": 152.9
       }
     },
@@ -62,8 +62,8 @@
       "town": "Edinburgh",
       "postcode": "EH20 9BY",
       "prices": {
-        "unleaded": 147.9,
-        "diesel": 180.9,
+        "unleaded": 146.9,
+        "diesel": 179.9,
         "super": 155.9
       }
     },
@@ -73,8 +73,8 @@
       "town": "Gateshead",
       "postcode": "NE11 9DH",
       "prices": {
-        "unleaded": 140.9,
-        "diesel": 176.9,
+        "unleaded": 139.9,
+        "diesel": 175.9,
         "super": 151.9
       }
     },
@@ -84,8 +84,8 @@
       "town": "Glasgow",
       "postcode": "G21 1YX",
       "prices": {
-        "unleaded": 141.9,
-        "diesel": 179.9,
+        "unleaded": 140.9,
+        "diesel": 177.9,
         "super": 150.9
       }
     },
@@ -95,7 +95,7 @@
       "town": "Haydock",
       "postcode": "WA11 9FA",
       "prices": {
-        "unleaded": 135.9,
+        "unleaded": 136.9,
         "diesel": 168.9,
         "super": 148.9
       }
@@ -106,8 +106,8 @@
       "town": "Leeds",
       "postcode": "LS10 1BG",
       "prices": {
-        "unleaded": 143.9,
-        "diesel": 177.9,
+        "unleaded": 142.9,
+        "diesel": 176.9,
         "super": 150.9
       }
     },
@@ -117,7 +117,7 @@
       "town": "Leicester",
       "postcode": "LE4 8BX",
       "prices": {
-        "unleaded": 145.9,
+        "unleaded": 144.9,
         "diesel": 178.9,
         "super": 152.9
       }
@@ -162,7 +162,7 @@
       "postcode": "RG2 6UE",
       "prices": {
         "unleaded": 142.9,
-        "diesel": 181.9,
+        "diesel": 180.9,
         "super": 150.9
       }
     },
@@ -173,7 +173,7 @@
       "postcode": "S9 4WU",
       "prices": {
         "unleaded": 143.9,
-        "diesel": 178.9,
+        "diesel": 177.9,
         "super": 151.9
       }
     },
@@ -216,7 +216,7 @@
       "town": "Watford",
       "postcode": "WD25 8JS",
       "prices": {
-        "unleaded": 147.9,
+        "unleaded": 146.9,
         "diesel": 177.9,
         "super": 157.9
       }
