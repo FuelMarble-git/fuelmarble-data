@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T00:13:42.427Z",
+  "updatedAt": "2026-12-15T05:45:26.084Z",
   "items": [
     {
       "retailer": "Costco",
@@ -20,7 +20,7 @@
       "prices": {
         "unleaded": 141.9,
         "diesel": 176.9,
-        "super": 158.9
+        "super": 157.9
       }
     },
     {
@@ -40,8 +40,8 @@
       "town": "Coventry",
       "postcode": "CV4 9AQ",
       "prices": {
-        "unleaded": 135.9,
-        "diesel": 170.9,
+        "unleaded": 137.9,
+        "diesel": 172.9,
         "super": 151.9
       }
     },
@@ -62,7 +62,7 @@
       "town": "Edinburgh",
       "postcode": "EH20 9BY",
       "prices": {
-        "unleaded": 145.9,
+        "unleaded": 144.9,
         "diesel": 177.9,
         "super": 154.9
       }
@@ -74,7 +74,7 @@
       "postcode": "NE11 9DH",
       "prices": {
         "unleaded": 138.9,
-        "diesel": 174.9,
+        "diesel": 173.9,
         "super": 147.9
       }
     },
@@ -139,8 +139,8 @@
       "town": "Manchester",
       "postcode": "M41 7PP",
       "prices": {
-        "unleaded": 139.9,
-        "diesel": 174.9,
+        "unleaded": 137.9,
+        "diesel": 172.9,
         "super": 147.9
       }
     },
@@ -150,8 +150,8 @@
       "town": "Oldham",
       "postcode": "OL9 8AU",
       "prices": {
-        "unleaded": 140.9,
-        "diesel": 176.9,
+        "unleaded": 139.9,
+        "diesel": 175.9,
         "super": 148.9
       }
     },
@@ -161,8 +161,8 @@
       "town": "Reading",
       "postcode": "RG2 6UE",
       "prices": {
-        "unleaded": 141.9,
-        "diesel": 179.9,
+        "unleaded": 140.9,
+        "diesel": 177.9,
         "super": 149.9
       }
     },
@@ -172,8 +172,8 @@
       "town": "Sheffield",
       "postcode": "S9 4WU",
       "prices": {
-        "unleaded": 140.9,
-        "diesel": 175.9,
+        "unleaded": 139.9,
+        "diesel": 174.9,
         "super": 150.9
       }
     },
@@ -206,7 +206,7 @@
       "postcode": "RM20 3WY",
       "prices": {
         "unleaded": 143.9,
-        "diesel": 179.9,
+        "diesel": 177.9,
         "super": 151.9
       }
     },
