@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T03:59:16.158Z",
+  "updatedAt": "2026-12-16T19:11:06.789Z",
   "items": [
     {
       "retailer": "Costco",
@@ -19,8 +19,8 @@
       "postcode": "BS11 9EZ",
       "prices": {
         "unleaded": 141.9,
-        "diesel": 175.9,
-        "super": 157.9
+        "diesel": 174.9,
+        "super": 156.9
       }
     },
     {
@@ -31,7 +31,7 @@
       "prices": {
         "unleaded": 140.9,
         "diesel": 167.9,
-        "super": 153.9
+        "super": 152.9
       }
     },
     {
@@ -42,7 +42,7 @@
       "prices": {
         "unleaded": 137.9,
         "diesel": 172.9,
-        "super": 150.9
+        "super": 149.9
       }
     },
     {
@@ -53,7 +53,7 @@
       "prices": {
         "unleaded": 142.9,
         "diesel": 176.9,
-        "super": 154.9
+        "super": 152.9
       }
     },
     {
@@ -73,8 +73,8 @@
       "town": "Gateshead",
       "postcode": "NE11 9DH",
       "prices": {
-        "unleaded": 138.9,
-        "diesel": 173.9,
+        "unleaded": 137.9,
+        "diesel": 172.9,
         "super": 147.9
       }
     },
@@ -84,9 +84,9 @@
       "town": "Glasgow",
       "postcode": "G21 1YX",
       "prices": {
-        "unleaded": 139.9,
+        "unleaded": 138.9,
         "diesel": 176.9,
-        "super": 148.9
+        "super": 147.9
       }
     },
     {
@@ -118,7 +118,7 @@
       "postcode": "LE4 8BX",
       "prices": {
         "unleaded": 142.9,
-        "diesel": 176.9,
+        "diesel": 175.9,
         "super": 150.9
       }
     },
@@ -128,9 +128,9 @@
       "town": "Liverpool",
       "postcode": "L3 7HY",
       "prices": {
-        "unleaded": 140.9,
-        "diesel": 172.9,
-        "super": 147.9
+        "unleaded": 137.9,
+        "diesel": 167.9,
+        "super": 144.9
       }
     },
     {
@@ -173,7 +173,7 @@
       "postcode": "S9 4WU",
       "prices": {
         "unleaded": 139.9,
-        "diesel": 174.9,
+        "diesel": 173.9,
         "super": 148.9
       }
     },
@@ -207,7 +207,7 @@
       "prices": {
         "unleaded": 142.9,
         "diesel": 177.9,
-        "super": 151.9
+        "super": 150.9
       }
     },
     {
