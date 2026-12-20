@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T14:45:55.663Z",
+  "updatedAt": "2026-12-20T14:55:38.511Z",
   "items": [
     {
       "retailer": "Costco",
@@ -74,7 +74,7 @@
       "postcode": "NE11 9DH",
       "prices": {
         "unleaded": 137.9,
-        "diesel": 172.9,
+        "diesel": 171.9,
         "super": 146.9
       }
     },
@@ -139,8 +139,8 @@
       "town": "Manchester",
       "postcode": "M41 7PP",
       "prices": {
-        "unleaded": 137.9,
-        "diesel": 172.9,
+        "unleaded": 135.9,
+        "diesel": 170.9,
         "super": 144.9
       }
     },
