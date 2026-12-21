@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T14:55:38.511Z",
+  "updatedAt": "2026-12-21T18:17:27.722Z",
   "items": [
     {
       "retailer": "Costco",
@@ -8,7 +8,7 @@
       "postcode": "B7 5SA",
       "prices": {
         "unleaded": 139.9,
-        "diesel": 173.9,
+        "diesel": 171.9,
         "super": 148.9
       }
     },
@@ -19,7 +19,7 @@
       "postcode": "BS11 9EZ",
       "prices": {
         "unleaded": 140.9,
-        "diesel": 171.9,
+        "diesel": 172.9,
         "super": 154.9
       }
     },
@@ -63,7 +63,7 @@
       "postcode": "EH20 9BY",
       "prices": {
         "unleaded": 143.9,
-        "diesel": 176.9,
+        "diesel": 175.9,
         "super": 151.9
       }
     },
@@ -139,8 +139,8 @@
       "town": "Manchester",
       "postcode": "M41 7PP",
       "prices": {
-        "unleaded": 135.9,
-        "diesel": 170.9,
+        "unleaded": 137.9,
+        "diesel": 172.9,
         "super": 144.9
       }
     },
@@ -162,7 +162,7 @@
       "postcode": "RG2 6UE",
       "prices": {
         "unleaded": 139.9,
-        "diesel": 177.9,
+        "diesel": 176.9,
         "super": 147.9
       }
     },
@@ -183,8 +183,8 @@
       "town": "Southampton",
       "postcode": "SO15 8TA",
       "prices": {
-        "unleaded": 145.9,
-        "diesel": 177.9,
+        "unleaded": 144.9,
+        "diesel": 175.9,
         "super": 154.9
       }
     },
@@ -205,8 +205,8 @@
       "town": "Thurrock",
       "postcode": "RM20 3WY",
       "prices": {
-        "unleaded": 142.9,
-        "diesel": 175.9,
+        "unleaded": 141.9,
+        "diesel": 174.9,
         "super": 149.9
       }
     },
