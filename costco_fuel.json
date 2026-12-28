@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T15:45:24.036Z",
+  "updatedAt": "2026-12-28T19:30:04.577Z",
   "items": [
     {
       "retailer": "Costco",
@@ -106,9 +106,9 @@
       "town": "Leeds",
       "postcode": "LS10 1BG",
       "prices": {
-        "unleaded": 139.9,
-        "diesel": 171.9,
-        "super": 148.9
+        "unleaded": 136.9,
+        "diesel": 168.9,
+        "super": 144.9
       }
     },
     {
