@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T19:30:04.577Z",
+  "updatedAt": "2026-12-29T16:50:31.147Z",
   "items": [
     {
       "retailer": "Costco",
@@ -216,7 +216,7 @@
       "town": "Watford",
       "postcode": "WD25 8JS",
       "prices": {
-        "unleaded": 141.9,
+        "unleaded": 140.9,
         "diesel": 171.9,
         "super": 154.9
       }
